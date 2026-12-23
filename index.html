@@ -323,7 +323,7 @@
           <p class="eyebrow">AI Governance by Design</p>
           <h1>AI governance, from someone who <span>builds AI.</span></h1>
           <p class="hero-lead">I help organizations adopt AI they can explain, audit, and defend.</p>
-          <p class="hero-copy">I am Daniel S. Demoz, an AI governance practitioner in Toronto. I write AI policy, assess AI risk, and review AI vendors against frameworks like NIST AI RMF, OSFI E-23, and PIPEDA. I also build machine learning systems, so my governance work starts from how models really behave.</p>
+          <p class="hero-copy">I am Daniel S. Demoz, an AI governance practitioner in Toronto. I write AI policy, assess AI risk, and review AI vendors against frameworks like NIST AI RMF, OSFI E-23, and PIPEDA. I also build machine learning systems, so my governance work starts from how models really behave. My latest project is a simulated model validation under OSFI E-23.</p>
           <div class="hero-actions">
             <a class="btn btn-copper" href="#work">See governance work <span aria-hidden="true">→</span></a>
             <a class="btn btn-outline-light" href="#research">Research and publications</a>
@@ -463,6 +463,31 @@
               <a class="btn btn-outline" href="https://github.com/DanielDemoz/evidence-ai-funding-audit" target="_blank" rel="noopener">Review the code ↗</a>
             </div>
           </div>
+        </article>
+
+        <article class="case" aria-labelledby="case-e23">
+          <div class="case-head">
+            <div>
+              <p class="label">Proof of concept · simulated · public data</p>
+              <h3 id="case-e23">E-23 Model Validation Proof of Concept</h3>
+              <p>Independent Model Validation under OSFI E-23. I reviewed a credit default model the way a bank's second-line validation team would, using 30,000 public records.</p>
+              <p>The result is a seven-document package: inventory record, data checks, performance, fairness, monitoring plan, validation report, and approval memo. The decision was to approve with conditions, for simulated use only. Production use was not approved.</p>
+              <div class="hero-actions">
+                <a class="btn btn-copper" href="https://danieldemoz.github.io/e23-model-validation/" target="_blank" rel="noopener">Read the summary ↗</a>
+                <a class="btn btn-outline" href="https://github.com/DanielDemoz/e23-model-validation" target="_blank" rel="noopener">Review the code ↗</a>
+              </div>
+            </div>
+            <div>
+              <h4>What the review found</h4>
+              <ul class="check-list" style="margin-top:0">
+                <li><b>Accuracy hid the problem.</b> Accuracy was 81%, but the model caught only 24% of defaulters.</li>
+                <li><b>A simple benchmark came close.</b> One repayment field reached an AUC of 0.69. The full model reached 0.72.</li>
+                <li><b>Errors were uneven by age.</b> Sound clients aged 50 plus were falsely flagged 1.89 times as often as those aged 30 to 39.</li>
+                <li><b>The data did not fit the use.</b> It is from Taiwan in 2005, so it cannot support a Canadian portfolio.</li>
+              </ul>
+            </div>
+          </div>
+          <p class="lesson" style="margin:0"><strong>Limits:</strong> the bank, the roles, and the independence are simulated. This is not a compliance assessment.</p>
         </article>
 
         <article class="case" aria-labelledby="case-c">
